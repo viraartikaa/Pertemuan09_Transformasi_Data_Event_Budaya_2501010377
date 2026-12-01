@@ -1,0 +1,28 @@
+{
+  "jenis_tiket": {
+    "mapping": {
+      "reguler": "Reguler",
+      "REGULER": "Reguler",
+      "Reguler": "Reguler",
+      "vip": "VIP",
+      "VIP": "VIP",
+      "pelajar": "Pelajar",
+      "Pelajar": "Pelajar",
+      "Student": "Pelajar"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui"
+  },
+  "asal_pengunjung": {
+    "mapping": {
+      "domestik": "Domestik",
+      "Domestik": "Domestik",
+      "lokal": "Domestik",
+      "WNA": "Mancanegara",
+      "Turis Asing": "Mancanegara",
+      "Mancanegara": "Mancanegara"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui"
+  }
+}
