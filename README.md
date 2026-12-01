@@ -161,8 +161,8 @@ pip install pandas numpy matplotlib pyarrow
 
 ## Penulis
 
-Nama: ........................
-NIM: ........................
-Kelas: ........................
+Nama: Ni Putu Vira Artika Dewi
+NIM: 2501010377
+Kelas: E
 
 Mata kuliah BIFP-243 Akuisisi dan Manajemen Data · Program Studi Informatika INSTIKI
